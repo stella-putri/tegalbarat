@@ -1,0 +1,177 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Kelurahan · Tegal Barat</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<div class="topline">
+  PORTAL INFORMASI WILAYAH · KOTA TEGAL
+</div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">TB</span>
+    <span>
+      <strong>TEGAL BARAT</strong>
+      <small>Portal Informasi Kecamatan</small>
+    </span>
+  </a>
+
+  <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+    ☰
+  </button>
+
+  <nav class="main-nav">
+    <a href="index.html">Beranda</a>
+    <a class="active" href="profil-kelurahan.html">Profil Kelurahan</a>
+    <a href="data-kependudukan.html">Data Kependudukan</a>
+    <a href="peta.html">Peta Geospasial</a>
+    <a href="informasi.html">Informasi</a>
+  </nav>
+</header>
+
+<main class="page-wrap">
+
+  <div class="breadcrumb">
+    <a href="index.html">Beranda</a> / Profil Kelurahan
+  </div>
+
+  <div class="page-title">
+    <div class="eyebrow">PROFIL WILAYAH</div>
+
+    <h1>Profil Kelurahan</h1>
+
+    <p>
+      Kenali informasi dan administrasi tujuh kelurahan
+      yang berada di Kecamatan Tegal Barat, Kota Tegal.
+    </p>
+  </div>
+
+  <section class="profile-layout">
+
+    <!-- PILIH KELURAHAN -->
+    <aside class="profile-picker">
+
+      <label for="villageSelect">Pilih Kelurahan</label>
+
+      <select id="villageSelect">
+        <option value="Muaraareja">Muaraareja</option>
+        <option value="Tegalsari">Tegalsari</option>
+        <option value="Kraton">Kraton</option>
+        <option value="Pekauman">Pekauman</option>
+        <option value="Kemandungan">Kemandungan</option>
+        <option value="Pesurungan Kidul">Pesurungan Kidul</option>
+        <option value="Debong Lor">Debong Lor</option>
+      </select>
+
+      <p class="muted small">
+        Pilih nama kelurahan untuk melihat profil dan
+        informasi administrasi wilayah.
+      </p>
+
+      <a
+        class="button button-primary full"
+        id="mapLink"
+        href="peta.html">
+        Lihat di Peta →
+      </a>
+
+    </aside>
+
+    <!-- INFORMASI PROFIL KELURAHAN -->
+    <article class="profile-content">
+
+      <div class="profile-cover">
+
+        <span class="eyebrow light">
+          KECAMATAN TEGAL BARAT · KOTA TEGAL
+        </span>
+
+        <h2 id="profileName">Muaraareja</h2>
+
+        <p>Profil wilayah kelurahan</p>
+
+      </div>
+
+      <div class="profile-body">
+
+        <!-- PROFIL SINGKAT -->
+        <h3>Profil Singkat</h3>
+
+        <p id="profileDescription">
+          Informasi profil singkat Kelurahan Muaraareja
+          belum dimasukkan. Deskripsi wilayah akan
+          dilengkapi berdasarkan sumber resmi yang
+          dapat diverifikasi.
+        </p>
+
+        <!-- INFORMASI ADMINISTRASI -->
+        <h3>Informasi Administrasi</h3>
+
+        <div class="detail-grid">
+
+          <div>
+            <small>Kecamatan</small>
+            <strong>Tegal Barat</strong>
+          </div>
+
+          <div>
+            <small>Kota</small>
+            <strong>Tegal</strong>
+          </div>
+
+          <div>
+            <small>Provinsi</small>
+            <strong>Jawa Tengah</strong>
+          </div>
+
+          <div>
+            <small>Jenis Wilayah</small>
+            <strong>Kelurahan</strong>
+          </div>
+
+        </div>
+
+      </div>
+
+    </article>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+
+  <div class="footer-brand">
+
+    <span class="brand-mark">TB</span>
+
+    <div>
+      <strong>TEGAL BARAT</strong>
+      <small>Portal Informasi Kecamatan</small>
+    </div>
+
+  </div>
+
+  <p>
+    Portal informasi dan peta geospasial
+    Kecamatan Tegal Barat, Kota Tegal.
+  </p>
+
+  <small>
+    © <span id="year"></span>
+    Portal Tegal Barat · Proyek WebGIS
+  </small>
+
+</footer>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>

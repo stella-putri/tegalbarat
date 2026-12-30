@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Peta Geospasial · Tegal Barat</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body class="map-page"><div class="topline">PORTAL INFORMASI WILAYAH · KOTA TEGAL</div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">TB</span><span><strong>TEGAL BARAT</strong><small>Portal Informasi Kecamatan</small></span></a><button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Beranda</a><a href="profil-kelurahan.html">Profil Kelurahan</a><a href="data-kependudukan.html">Data Kependudukan</a><a class="active" href="peta.html">Peta Geospasial</a><a href="informasi.html">Informasi</a></nav></header>
+<main class="page-wrap map-wrap"><div class="breadcrumb"><a href="index.html">Beranda</a> / Peta Geospasial</div><div class="page-title compact"><div class="eyebrow">SISTEM INFORMASI GEOGRAFIS</div><h1>Peta Geospasial Kecamatan Tegal Barat</h1><p>Gunakan kontrol pencarian, layer, dan legenda yang tersedia di dalam peta.</p></div><section class="map-shell"><aside class="map-sidebar"><div class="sidebar-heading"><span class="sidebar-icon">⌖</span><div><strong>Kontrol Peta</strong><small>Cari dan atur layer wilayah</small></div></div><label for="quickVillage">Pilih Kelurahan</label><select id="quickVillage"><option value="">Semua wilayah</option><option>Muaraareja</option><option>Tegalsari</option><option>Kraton</option><option>Pekauman</option><option>Kemandungan</option><option>Pesurungan Kidul</option><option>Debong Lor</option></select><a class="button button-outline full" href="profil-kelurahan.html">Buka Profil Kelurahan</a><div class="sidebar-note"><strong>Pencarian fasilitas</strong><p>Untuk mencari sekolah atau fasilitas pendidikan, gunakan fitur Layer Search yang disiapkan pada peta qgis2web.</p></div><div class="sidebar-note"><strong>Pengaturan layer</strong><p>Gunakan kontrol layer di dalam peta untuk mengaktifkan atau menonaktifkan tampilan titik, garis, polygon, dan batas administrasi.</p></div><div class="sidebar-note"><strong>Legenda</strong><p>Legenda mengikuti simbol dan layer yang sudah diatur saat peta diekspor dari QGIS.</p></div></aside><div class="map-frame-wrap"><div class="map-frame-toolbar"><strong>Peta Kecamatan Tegal Barat</strong><a href="peta/index.html" target="_blank" rel="noopener">Buka peta penuh ↗</a></div><iframe class="map-frame" src="peta/index.html" title="Peta interaktif Kecamatan Tegal Barat" loading="lazy"></iframe><div class="map-missing" id="mapMissing"><strong>Peta belum ditemukan.</strong><span>Letakkan seluruh isi hasil ekspor qgis2web ke folder <code>peta</code> di samping file <code>peta.html</code>.</span></div></div></section></main><footer class="site-footer"><div class="footer-brand"><span class="brand-mark">TB</span><div><strong>TEGAL BARAT</strong><small>Portal Informasi Kecamatan</small></div></div><p>Portal informasi dan peta geospasial Kecamatan Tegal Barat, Kota Tegal.</p><small>© <span id="year"></span> Portal Tegal Barat · Proyek WebGIS</small></footer>
+<script src="assets/js/app.js"></script>
+<script>
+  window.SUPABASE_CONFIG = {
+    url: "https://fzfhuihnqtynxuasldat.supabase.co",
+    key: "sb_publishable_zW25z3iLWcgT1wWiGZHZoA_Ndh2ls2N"
+  };
+
+  fetch(`${window.SUPABASE_CONFIG.url}/rest/v1/lokasi_tegal_barat?select=id,nama`, {
+    headers: {
+      apikey: window.SUPABASE_CONFIG.key,
+      Authorization: `Bearer ${window.SUPABASE_CONFIG.key}`
+    }
+  })
+    .then(async (r) => {
+      const data = await r.json();
+      if (!r.ok) throw new Error(JSON.stringify(data));
+      console.log("Supabase PostGIS:", data);
+    })
+    .catch((err) => console.error("Supabase error:", err));
+</script></body></html>

@@ -1,0 +1,256 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portal Kecamatan Tegal Barat</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <div class="topline">
+    PORTAL INFORMASI WILAYAH · KOTA TEGAL
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Beranda Tegal Barat">
+      <span class="brand-mark">TB</span>
+      <span>
+        <strong>TEGAL BARAT</strong>
+        <small>Portal Informasi Kecamatan</small>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a class="active" href="index.html">Beranda</a>
+
+      <div class="nav-group">
+        <button class="nav-drop" type="button">Profil Wilayah ▾</button>
+        <div class="dropdown">
+          <a href="profil-kecamatan.html">Profil Kecamatan</a>
+          <a href="profil-kelurahan.html">Profil Kelurahan</a>
+        </div>
+      </div>
+
+      <a href="data-kependudukan.html">Data Kependudukan</a>
+      <a href="peta.html">Peta Geospasial</a>
+      <a href="informasi.html">Informasi</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO / BERANDA -->
+    <section class="hero">
+
+      <div class="hero-copy">
+        <div class="eyebrow">
+          SELAMAT DATANG DI PORTAL KECAMATAN
+        </div>
+
+        <h1>
+          Mengenal Wilayah<br>
+          <span>Tegal Barat</span>
+        </h1>
+
+        <p>
+          Temukan informasi wilayah, profil kelurahan,
+          data kependudukan, serta fasilitas umum melalui
+          portal informasi dan peta geospasial Kecamatan Tegal Barat.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="peta.html">
+            Jelajahi Peta <span>→</span>
+          </a>
+
+          <a class="button button-outline" href="profil-kecamatan.html">
+            Lihat Profil Wilayah
+          </a>
+        </div>
+      </div>
+
+      <!-- PETA ADMINISTRASI ASLI -->
+      <div class="hero-art" aria-label="Peta administrasi Kecamatan Tegal Barat">
+
+        <div class="map-card">
+
+          <div class="map-card-head">
+            <span class="map-dot"></span>
+            PETA ADMINISTRASI
+          </div>
+
+          <div class="map-image-card">
+            <img
+              src="assets/images/peta-tegal-barat.png"
+              alt="Peta Administrasi Kecamatan Tegal Barat"
+              class="map-administrasi"
+            >
+
+            <p class="muted small">
+              Peta Administrasi Kecamatan Tegal Barat,
+              Kota Tegal.
+            </p>
+          </div>
+
+          <div class="map-card-foot">
+            <strong>7 Kelurahan</strong>
+            <span>Kecamatan Tegal Barat · Kota Tegal</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- RINGKASAN WILAYAH -->
+    <section class="stats-row" aria-label="Ringkasan wilayah">
+
+      <div class="stat">
+        <span class="stat-icon">▦</span>
+        <div>
+          <strong>7</strong>
+          <small>Kelurahan</small>
+        </div>
+      </div>
+
+      <div class="stat">
+        <span class="stat-icon">⌖</span>
+        <div>
+          <strong>WebGIS</strong>
+          <small>Peta Geospasial</small>
+        </div>
+      </div>
+
+      <div class="stat">
+        <span class="stat-icon">▤</span>
+        <div>
+          <strong>Profil</strong>
+          <small>Informasi Wilayah</small>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PROFIL KELURAHAN -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">JELAJAHI WILAYAH</div>
+          <h2>Profil Kelurahan</h2>
+          <p>
+            Pilih kelurahan untuk melihat halaman profil
+            dan informasi wilayahnya.
+          </p>
+        </div>
+
+        <a class="text-link" href="profil-kelurahan.html">
+          Semua kelurahan →
+        </a>
+      </div>
+
+      <div class="village-grid" id="villageCards"></div>
+
+    </section>
+
+    <!-- PETA GEOSPASIAL -->
+    <section class="feature-band">
+
+      <div>
+        <div class="eyebrow light">PETA GEOSPASIAL</div>
+
+        <h2>
+          Jelajahi Tegal Barat melalui peta interaktif
+        </h2>
+
+        <p>
+          Lihat batas administrasi kelurahan dan sebaran
+          fasilitas umum melalui peta yang diolah menggunakan QGIS.
+        </p>
+
+        <a class="button button-light" href="peta.html">
+          Buka Peta Geospasial →
+        </a>
+      </div>
+
+      <div class="feature-symbol" aria-hidden="true">⌖</div>
+
+    </section>
+
+    <!-- INFORMASI WILAYAH -->
+    <section class="section info-section">
+
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">INFORMASI WILAYAH</div>
+          <h2>Informasi dan Data</h2>
+          <p>
+            Informasi resmi dan data wilayah Kecamatan Tegal Barat.
+          </p>
+        </div>
+      </div>
+
+      <div class="info-grid">
+
+        <a class="info-card" href="data-kependudukan.html">
+          <span>▤</span>
+          <strong>Data Kependudukan</strong>
+          <small>Informasi jumlah dan komposisi penduduk.</small>
+          <b>Jelajahi →</b>
+        </a>
+
+        <a class="info-card" href="peta.html">
+          <span>⌖</span>
+          <strong>Peta Geospasial</strong>
+          <small>Peta administrasi dan lokasi fasilitas umum.</small>
+          <b>Jelajahi →</b>
+        </a>
+
+        <a class="info-card" href="informasi.html">
+          <span>▣</span>
+          <strong>Informasi Wilayah</strong>
+          <small>Pengumuman, dokumentasi, dan informasi kecamatan.</small>
+          <b>Jelajahi →</b>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="footer-brand">
+      <span class="brand-mark">TB</span>
+
+      <div>
+        <strong>TEGAL BARAT</strong>
+        <small>Portal Informasi Kecamatan</small>
+      </div>
+    </div>
+
+    <p>
+      Portal informasi dan peta geospasial Kecamatan
+      Tegal Barat, Kota Tegal.
+    </p>
+
+    <small>
+      © <span id="year"></span>
+      Portal Tegal Barat · Proyek WebGIS
+    </small>
+
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
